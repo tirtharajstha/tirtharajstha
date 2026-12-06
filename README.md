@@ -1,16 +1,16 @@
 # 👋 Hi, I'm Tirtha Raj Shrestha
 
-\<h3 align="center">🌐 ISP Network Engineer | 🚀 Aspiring DevOps Engineer\</h3>
+<h3 align="center">🌐 ISP Network Engineer | 🚀 Aspiring DevOps Engineer</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Service+Provider+Networking;Routing+%26+Switching;OSPF+%7C+BGP+%7C+IS-IS;MPLS+%7C+VPLS+%7C+VRF;Learning+DevOps+%26+Automation](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=700\&lines=Service+Provider+Networking;Routing+%26+Switching;OSPF+%7C+BGP+%7C+IS-IS;MPLS+%7C+VPLS+%7C+VRF;Learning+DevOps+%26+Automation)" alt="Typing SVG" />
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Service+Provider+Networking;Routing+%26+Switching;OSPF+%7C+BGP+%7C+IS-IS;MPLS+%7C+VPLS+%7C+VRF;Learning+DevOps+%26+Automation" alt="Typing SVG" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/ISP-Networking-blue?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/ISP-Networking-blue?style=for-the-badge\&logo=cisco\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Service%20Provider%20Networks-orange?style=for-the-badge](https://img.shields.io/badge/Focus-Service%20Provider%20Networks-orange?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Learning-DevOps-success?style=for-the-badge](https://img.shields.io/badge/Learning-DevOps-success?style=for-the-badge)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/ISP-Networking-blue?style=for-the-badge&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/Focus-Service%20Provider%20Networks-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Learning-DevOps-success?style=for-the-badge" />
+</p>
 
 ---
 
@@ -34,32 +34,26 @@ I'm also expanding my knowledge in DevOps, Linux, automation, containerization, 
 
 ### 🔀 Routing Protocols
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/OSPF-0078D4?style=for-the-badge](https://img.shields.io/badge/OSPF-0078D4?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/BGP-00599C?style=for-the-badge](https://img.shields.io/badge/BGP-00599C?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/IS--IS-6A5ACD?style=for-the-badge](https://img.shields.io/badge/IS--IS-6A5ACD?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/RIP-555555?style=for-the-badge](https://img.shields.io/badge/RIP-555555?style=for-the-badge)" />
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/OSPF-0078D4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/BGP-00599C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/IS--IS-6A5ACD?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RIP-555555?style=for-the-badge" />
+</p>
 
 ### 🛰️ MPLS & VPN Technologies
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/MPLS-00599C?style=for-the-badge](https://img.shields.io/badge/MPLS-00599C?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/VPLS-0078D4?style=for-the-badge](https://img.shields.io/badge/VPLS-0078D4?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/VRF-6A5ACD?style=for-the-badge](https://img.shields.io/badge/VRF-6A5ACD?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/L2VPN-orange?style=for-the-badge](https://img.shields.io/badge/L2VPN-orange?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/L3VPN-green?style=for-the-badge](https://img.shields.io/badge/L3VPN-green?style=for-the-badge)" />
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/MPLS-00599C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/VPLS-0078D4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/VRF-6A5ACD?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/L2VPN-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/L3VPN-green?style=for-the-badge" />
+</p>
 
 ### 🔧 Switching & Network Infrastructure
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/VLAN-6A5ACD?style=for-the-badge](https://img.shields.io/badge/VLAN-6A5ACD?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/802.1Q-blue?style=for-the-badge](https://img.shields.io/badge/802.1Q-blue?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge](https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/DNS%20%26%20DHCP-green?style=for-the-badge](https://img.shields.io/badge/DNS%20%26%20DHCP-green?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/IPv4%20%26%20IPv6-blue?style=for-the-badge](https://img.shields.io/badge/IPv4%20%26%20IPv6-blue?style=for-the-badge)" />
-\</p>
+<p>   <img src="https://img.shields.io/badge/VLAN-6A5ACD?style=for-the-badge" />   <img src="https://img.shields.io/badge/802.1Q-blue?style=for-the-badge" />   <img src="https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge" />   <img src="https://img.shields.io/badge/DNS%20%26%20DHCP-green?style=for-the-badge" />   <img src="https://img.shields.io/badge/IPv4%20%26%20IPv6-blue?style=for-the-badge" /> </p>
 
 ### 📡 ISP & Service Provider Networking
 
@@ -76,9 +70,7 @@ I'm also expanding my knowledge in DevOps, Linux, automation, containerization, 
 
 ## 🚀 DevOps & Infrastructure
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=linux,bash,git,github,docker,kubernetes,jenkins,ansible,terraform,aws,nginx,python&perline=6](https://skillicons.dev/icons?i=linux,bash,git,github,docker,kubernetes,jenkins,ansible,terraform,aws,nginx,python\&perline=6)" />
-\</p>
+<p align="center">   <img src="https://skillicons.dev/icons?i=linux,bash,git,github,docker,kubernetes,jenkins,ansible,terraform,aws,nginx,python&perline=6" /> </p>
 
 ### Technologies I'm Learning
 
@@ -114,9 +106,9 @@ Explore my repositories:
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=tirtharajstha&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=tirtharajstha\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=tirtharajstha&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=tirtharajstha\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+<p align="center">   <img src="https://github-readme-stats.vercel.app/api?username=tirtharajstha&show_icons=true&theme=tokyonight&hide_border=true" height="165" />   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tirtharajstha&layout=compact&theme=tokyonight&hide_border=true" height="165" /> </p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=tirtharajstha&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=tirtharajstha\&theme=tokyonight\&hide_border=true)" width="70%" /> \</p>
+<p align="center">   <img src="https://streak-stats.demolab.com?user=tirtharajstha&theme=tokyonight&hide_border=true" width="70%" /> </p>
 
 ---
 
@@ -146,7 +138,9 @@ Explore my repositories:
 
 ## 🤝 Connect With Me
 
-\<p align="center">   \<a href="[https://github.com/tirtharajstha](https://github.com/tirtharajstha)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+<p align="center">   <a href="https://github.com/tirtharajstha">     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />   </a> </p>
+
+
 
 ---
 
