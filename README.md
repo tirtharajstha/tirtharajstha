@@ -1,36 +1,40 @@
-
-<h1 align="center">👋 Hi, I'm Tirtha Raj Shrestha</h1>
+👋 Hi, I'm Tirtha Raj Shrestha
 
 <h3 align="center">🌐 ISP Network Engineer | 🚀 Aspiring DevOps Engineer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=ISP+Network+Engineering;OSPF+%7C+BGP+%7C+IS-IS;MPLS+%7C+VPLS+%7C+VRF;Linux+%7C+Docker+%7C+Kubernetes;Learning+DevOps+Every+Day" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=ISP+Network+Engineering;Routing+%26+Switching;OSPF+%7C+BGP+%7C+IS-IS;MPLS+%7C+VPLS+%7C+VRF;Learning+DevOps+Every+Day" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/ISP-Networking-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Routing-Service%20Provider-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Service%20Provider-Networks-orange?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Focus-DevOps-success?style=for-the-badge" />
 </p>
 
----
+👨‍💻 About Me
 
-## 👨‍💻 About Me
+I'm working in the Internet Service Provider (ISP) industry, with an interest in service provider networks, routing protocols, network infrastructure, and network operations.
 
-I'm working in the Internet Service Provider (ISP) industry, interested in service provider networks, routing protocols, network infrastructure and automation.
+I'm also expanding my knowledge in DevOps, Linux, automation, containerization, and cloud technologies.
 
-- 🌐 Working in ISP Networking.
-- 🔀 Interested in Routing & Switching.
-- 🛰️ Exploring Service Provider Technologies.
-- 🚀 Currently learning DevOps.
-- 🐧 Exploring Linux and Server Administration.
-- ☁️ Interested in Cloud and Automation.
+🌐 Working in ISP Networking.
 
----
+🔀 Interested in Routing & Switching.
 
-## 🌐 Networking Technologies
+🛰️ Exploring Service Provider Network Technologies.
 
-### Routing Protocols
+🚀 Currently learning DevOps Engineering.
+
+🐧 Exploring Linux and Server Administration.
+
+☁️ Interested in Cloud Computing and Automation.
+
+🎯 Goal: Grow as a Network and DevOps Engineer.
+
+🌐 Networking Technologies
+
+🔀 Routing Protocols
 
 <p>
   <img src="https://img.shields.io/badge/OSPF-0078D4?style=for-the-badge" />
@@ -39,7 +43,7 @@ I'm working in the Internet Service Provider (ISP) industry, interested in servi
   <img src="https://img.shields.io/badge/RIP-555555?style=for-the-badge" />
 </p>
 
-### MPLS & VPN Technologies
+🛰️ MPLS & VPN Technologies
 
 <p>
   <img src="https://img.shields.io/badge/MPLS-00599C?style=for-the-badge" />
@@ -49,7 +53,7 @@ I'm working in the Internet Service Provider (ISP) industry, interested in servi
   <img src="https://img.shields.io/badge/L3VPN-green?style=for-the-badge" />
 </p>
 
-### Switching & Infrastructure
+🔧 Switching & Network Infrastructure
 
 <p>
   <img src="https://img.shields.io/badge/VLAN-6A5ACD?style=for-the-badge" />
@@ -59,80 +63,131 @@ I'm working in the Internet Service Provider (ISP) industry, interested in servi
   <img src="https://img.shields.io/badge/DNS%20%7C%20DHCP-green?style=for-the-badge" />
 </p>
 
----
+📡 ISP & Service Provider Networking
 
-## 🚀 DevOps & Infrastructure
+Core Network Routing
+
+Edge and Aggregation Networking
+
+Internet Routing
+
+Network Troubleshooting
+
+Routing Policies and Route Management
+
+Customer Connectivity
+
+Network Monitoring
+
+🚀 DevOps & Infrastructure
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=linux,bash,git,github,docker,kubernetes,jenkins,ansible,terraform,aws,nginx,python&perline=6" />
 </p>
 
-**Currently learning:**
-- Linux Administration
-- Docker & Containerization
-- Kubernetes
-- Jenkins & CI/CD
-- Ansible
-- Terraform
-- AWS Cloud
+Technologies I'm Learning
 
----
+🐧 Linux Administration
 
-## 📂 Networking & DevOps Projects
+🐳 Docker & Containerization
 
-| Project | Description |
-|---|---|
-| OSPF | Dynamic Routing |
-| BGP | Inter-domain Routing |
-| IS-IS | Interior Gateway Routing |
-| MPLS | Label Switching |
-| VPLS | Layer 2 VPN |
-| VRF | Virtual Routing & Forwarding |
-| Jenkins | CI/CD Automation |
-| Harbor | Container Registry |
+☸️ Kubernetes
 
-Explore my projects:
+🔄 Jenkins & CI/CD
 
-[View All Repositories](https://github.com/tirtharajstha?tab=repositories)
+⚙️ Ansible Automation
 
----
+🏗️ Terraform & Infrastructure as Code
 
-## 📊 GitHub Statistics
+☁️ AWS Cloud Computing
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tirtharajstha&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tirtharajstha&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
+🔧 Git & GitHub
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=tirtharajstha&theme=tokyonight&hide_border=true" width="70%" />
-</p>
+📂 Networking & DevOps Projects
 
----
+Technology
 
-## 🎯 Learning Roadmap
+Project / Area
 
-**Networking**
-- [ ] Advanced OSPF
-- [ ] BGP & Route Policies
-- [ ] IS-IS
-- [ ] MPLS
-- [ ] VPLS & L2VPN
-- [ ] VRF & L3VPN
-- [ ] IPv6
+OSPF
 
-**DevOps**
-- [ ] Linux
-- [ ] Docker
-- [ ] Kubernetes
-- [ ] Jenkins
-- [ ] Ansible
-- [ ] Terraform
-- [ ] AWS
+Dynamic Routing Configuration
 
----
+BGP
 
-## 🤝 Connect With Me
+Border Gateway Protocol Labs
+
+IS-IS
+
+Interior Gateway Routing Labs
+
+MPLS
+
+MPLS Fundamentals and Configuration
+
+VPLS
+
+Layer 2 VPN Concepts
+
+VRF
+
+Virtual Routing and Forwarding
+
+Jenkins
+
+CI/CD Automation
+
+Harbor
+
+Container Registry Deployment
+
+Explore my repositories:
+
+<p>   <a href="https://github.com/tirtharajstha?tab=repositories">     <img src="https://img.shields.io/badge/View%20All%20Repositories-181717?style=for-the-badge&logo=github" />   </a> </p>
+
+📊 GitHub Statistics
+
+<p align="center">   <img src="https://github-readme-stats.vercel.app/api?username=tirtharajstha&show_icons=true&theme=tokyonight&hide_border=true" height="165" />   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tirtharajstha&layout=compact&theme=tokyonight&hide_border=true" height="165" /> </p>
+
+<p align="center">   <img src="https://streak-stats.demolab.com?user=tirtharajstha&theme=tokyonight&hide_border=true" width="70%" /> </p>
+
+🎯 My Learning Roadmap
+
+Networking
+
+Advanced OSPF
+
+BGP Routing & Route Policies
+
+IS-IS Routing
+
+MPLS Architecture
+
+L2VPN & L3VPN
+
+VPLS
+
+VRF
+
+IPv6 Networking
+
+DevOps
+
+Advanced Linux Administration
+
+Docker & Containerization
+
+Kubernetes
+
+Jenkins & CI/CD Pipelines
+
+Ansible Automation
+
+Terraform
+
+AWS Cloud Computing
+
+🤝 Connect With Me
 
 <p align="center">
   <a href="https://github.com/tirtharajstha">
@@ -141,7 +196,7 @@ Explore my projects:
 </p>
 
 <p align="center">
-  ⭐ Thanks for visiting my profile!
+  ⭐ Thanks for visiting my GitHub profile!
   <br/>
   🌐 Networking | 🚀 DevOps | ☁️ Automation
   <br/>
