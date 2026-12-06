@@ -140,14 +140,10 @@ Explore my repositories:
 
 <p align="center">   <a href="https://github.com/tirtharajstha">     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />   </a> </p>
 
-
-
----
-
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my GitHub profile!
-&#x20; \<br/>
-&#x20; 🌐 Networking | 🚀 DevOps | ☁️ Automation
-&#x20; \<br/>
-&#x20; \<b>Learning Every Day, Building Every Day!\</b>
-\</p>
+<p align="center">
+  ⭐ Thanks for visiting my GitHub profile!
+  <br/>
+  🌐 Networking | 🚀 DevOps | ☁️ Automation
+  <br/>
+  <b>Learning Every Day, Building Every Day!</b>
+</p>
