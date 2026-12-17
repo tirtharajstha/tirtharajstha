@@ -113,19 +113,6 @@ Explore my repositories:
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tirtharajstha&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tirtharajstha&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Programming Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=tirtharajstha&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Contribution Streak" />
-</p>
-
----
-
 ## 🎯 My Learning Roadmap
 
 ### Networking
